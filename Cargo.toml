@@ -1,0 +1,39 @@
+[package]
+name = "three-tui"
+version = "0.1.0"
+edition = "2024"
+description = "A simple TUI client integration of the threema-sdk in Rust."
+repository = "https://github.com/kodee2k/3tui"
+homepage = "https://empero.org"
+readme = "README.md"
+
+[dependencies]
+anyhow = "1"
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+chrono = { version = "0.4", features = ["clock", "serde"] }
+crypto_secretbox = { version = "0.1", default-features = false, features = ["alloc", "salsa20"] }
+crossterm = "0.28"
+data-encoding = "2"
+directories = "6"
+futures-util = "0.3"
+hex = "0.4"
+libthreema = { path = "external/threema-android-src/domain/libthreema/lib" }
+mime_guess = "2"
+pbkdf2 = "0.12"
+prost = "0.14"
+rand = "0.8"
+ratatui = "0.29"
+reqwest = { version = "0.13", default-features = false, features = ["http2", "native-tls"] }
+salsa20 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+subtle = "2"
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
+tokio-tungstenite = { version = "0.28", default-features = false, features = ["connect", "native-tls"] }
+toml = "0.9"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+
+[patch.crates-io]
+blake2 = { path = "external/threema-android-src/domain/libthreema/patches/blake2" }

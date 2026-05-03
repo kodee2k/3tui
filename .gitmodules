@@ -1,0 +1,3 @@
+[submodule "external/threema-android-src"]
+	path = external/threema-android-src
+	url = https://github.com/threema-ch/threema-android

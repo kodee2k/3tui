@@ -1,0 +1,9 @@
+/target/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
